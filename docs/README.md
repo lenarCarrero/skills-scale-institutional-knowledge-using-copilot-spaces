@@ -5,6 +5,15 @@ OctoAcme follows a structured, iterative project management approach focused on 
 
 Use this README to quickly find the right process document for each phase of work and to understand core principles and how to contribute updates.
 
+## Brief Process Overview
+OctoAcme uses a five-stage project lifecycle: Initiation, Planning, Execution & Tracking, Release & Deployment, and Retrospective & Continuous Improvement. Each stage has clear artifacts and responsibilities:
+
+- Initiation: validate the problem, create a one-pager, align stakeholders, and decide go/no-go.
+- Planning: build a prioritized backlog, estimate effort, identify dependencies, and define the Definition of Done.
+- Execution & Tracking: run sprints/iterations, use project boards and PR workflows, track velocity and risks, and maintain CI/QA.
+- Release & Deployment: prepare release notes, run pre-release checks and smoke tests, deploy via an automated pipeline when possible, and have rollback plans.
+- Retrospective: capture learnings, create action items, and measure impact.
+
 ## Core Principles
 - Customer-first: prioritize customer value and usability.
 - Iterative delivery: deliver small, testable increments.
@@ -67,4 +76,4 @@ That template collects: which doc to update, a summary of changes, rationale, su
 
 ---
 
-If you'd like, I can open a pull request that adds this README (per issue #2) so the change can be reviewed. Otherwise I can add it directly — which would you prefer?
+This pull request adds the new docs/README.md as requested in issue #2. It provides a central index plus a short overview of OctoAcme's project management processes.
